@@ -1,5 +1,7 @@
 # acemusic_api_demo
 
+English | [中文](README.zh-CN.md)
+
 A minimal example of making a **cover song** with the [ACE Music API](https://acemusic.ai/api-docs/): take a song, read its style, lyrics and score, then generate a new version with `acemusic1.1-preview`.
 
 ## How it works
